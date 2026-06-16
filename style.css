@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+}
+
+.amountSelector {
+    margin: 0 auto;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(60, 189, 189, 0);
+}
